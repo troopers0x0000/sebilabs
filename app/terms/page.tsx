@@ -90,15 +90,6 @@ export default function TermsPage() {
             </p>
           </section>
 
-          <section>
-            <h2 className="text-xl font-semibold text-foreground mt-8 mb-4">Contact Us</h2>
-            <p className="text-muted-foreground">
-              If you have any questions about these Terms of Service, please contact us at{" "}
-              <a href="mailto:hello@sebilabs.com" className="text-primary hover:underline">
-                hello@sebilabs.com
-              </a>
-            </p>
-          </section>
         </div>
       </div>
     </main>

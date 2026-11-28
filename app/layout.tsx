@@ -8,10 +8,10 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 
 export const metadata: Metadata = {
   title: {
-    default: 'Sebilabs - We help businesses grow with technology',
+    default: 'Sebilabs — Coming Soon',
     template: '%s | Sebilabs'
   },
-  description: 'Sebilabs is a technology studio that helps businesses apply modern tools — from web platforms to AI automation — to unlock growth.',
+  description: 'A new chapter is taking shape at Sebilabs. Our new home is nearly ready — come back soon to see what we have been working on.',
   keywords: ['technology studio', 'web development', 'AI automation', 'digital infrastructure', 'startup', 'India', 'custom software', 'business automation'],
   authors: [{ name: 'Sebilabs' }],
   creator: 'Sebilabs',
@@ -73,11 +73,6 @@ const jsonLd = {
   description: 'Technology studio helping businesses grow with web platforms, AI automation, and digital infrastructure.',
   url: 'https://sebilabs.com',
   logo: 'https://sebilabs.com/logo.png',
-  contactPoint: {
-    '@type': 'ContactPoint',
-    contactType: 'customer service',
-    availableLanguage: ['English', 'Hindi'],
-  },
   sameAs: [
     'https://twitter.com/sebilabs',
     'https://linkedin.com/company/sebilabs',

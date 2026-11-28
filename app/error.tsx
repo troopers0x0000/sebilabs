@@ -36,7 +36,7 @@ export default function Error({
             Try Again
           </Button>
           <Button variant="outline" asChild>
-            <a href="mailto:hello@sebilabs.com">Contact Support</a>
+            <a href="/">Return to Sebilabs</a>
           </Button>
         </div>
         {error.digest && (
